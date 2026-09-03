@@ -1440,11 +1440,11 @@ import utilities as ut
 
 video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\4.mp4"
 video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\7.mp4"
-video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\5.mp4"
+# video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\5.mp4"
 
 # Other examples:
 # video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\61_passive_thermal.mpg"
-video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\71_2026-07-15\02_Psychometric_Tests\71_HDRS_Thermal_30_40.mpg"
+# video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\71_2026-07-15\02_Psychometric_Tests\71_HDRS_Thermal_30_40.mpg"
 
 
 # ============================================================

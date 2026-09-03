@@ -1,3 +1,5 @@
+# Final File for YOGA Thermal, including markers 
+
 # ============================================================
 # DRIVER FILE
 # Using all ROI functions from utilities.py
@@ -30,9 +32,9 @@ import utilities as ut
 # VIDEO PATH
 # ============================================================
 
-# video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\7.mp4"
 video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\4.mp4"
-video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\8.mp4"
+# video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\4.mp4"
+# video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\8.mp4"
 
 # Other examples:
 # video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\61_passive_thermal.mpg"
@@ -672,7 +674,7 @@ while True:
         "Original Frame",
         original_frame
     )
-
+    print("PRCESSING FRAMES...")
 
     # ========================================================
     # QUIT

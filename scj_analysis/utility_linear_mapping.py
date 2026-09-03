@@ -1,5 +1,6 @@
 # This file contians all the Utilities that will be required to map pixel values to Temperature (in Celsius).
-# contains 3 functions as of now, will more functionalities as needed....
+# contains 3 functions as of now, will add more functionalities as needed....
+# Final Linear mapping (pixel intensity to TEMPERATURE in degree Celcius) for HTI thermal data --- by Akash V.
 
 
 import cv2
@@ -38,7 +39,7 @@ def get_one_pixel_column(path):
     right_frame = frame[:, 640: 800]   # Legend
     # right_frame = cv2.imread(r"D:\akashvProfile-TESTO-recorded-InCDAC-Lab\thermal-data\cropped_and_saved\legend\frame_000000_legend.png")
     # right_frame = cv2.cvtColor(right_frame, cv2.COLOR_BGR2GRAY)
-    onlyright_frame = right_frame[33:446,26:74]   # color pallete box in legend(calcualted excat pixel cordinates in MS Paint)
+    onlyright_frame = right_frame[33:446,26:74]   # color pallete box in legend(calcualted excat pixel cordinates using MS Paint Manually...)
 
     print("Frame shape:", right_frame.shape)
 
@@ -66,8 +67,9 @@ def get_one_pixel_column(path):
 #Function 2
 def get_first_last_element_from_OnePixelColumn_AND_min_max_from_filename(lst, path):
     """
-    this function takes the list of pixel values from thefuntion "get_one_pixel_column()" and the path of the video file as input,extracts the min and max temperature values 
-    from the filename, and returns them along with the first and last elements of the pixel column array.
+    this function takes the list of pixel values from thefuntion "get_one_pixel_column()" and the path of
+    the video file as input,extracts the min and max temperature values from the filename, and returns them
+    along with the first and last elements of the pixel column array.
     """
 
     import os
@@ -144,16 +146,16 @@ def driver_get_temperature(video_path, pixel_value):
     """
 
     # Step 1: Read calibration column from legend
-    pixel_column = get_one_pixel_column(video_path)            # calling function1
+    pixel_column = get_one_pixel_column(video_path)            # calling function-1
 
-    # Step 2: Get calibration values                           # calling function2
+    # Step 2: Get calibration values                           # calling function-2
     min_temp, max_temp, first_pixel, last_pixel = \
         get_first_last_element_from_OnePixelColumn_AND_min_max_from_filename(
             pixel_column,
             video_path
         )
 
-    # Step 3: Convert pixel → temperature                     # calling function3
+    # Step 3: Convert pixel → temperature                     # calling function-3
     temperature = map_pixel_to_temperature(
         pixel_value,
         min_temp,
