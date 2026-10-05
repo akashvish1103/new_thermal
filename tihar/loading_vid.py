@@ -9,13 +9,15 @@ import pandas as pd
 # ==========================================================
 
 #Input Video Path (RGB/Thermal)
-VIDEO_PATH = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\61_passive_thermal.mpg"
+# VIDEO_PATH = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\61_passive_thermal.mpg"
+VIDEO_PATH = r"E:\sorted_data\87\87_Passive_Thermal_30_40.mpg"
 
 # Markes File Path (CSV)
-TIMESTAMP_CSV = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\61_Passive_Markers.csv"
+# TIMESTAMP_CSV = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\61_Passive_Markers.csv"
+TIMESTAMP_CSV = r"E:\sorted_data\87\87_Passive_Markers.csv"
 
 # Output Folder for the clipped videos
-OUTPUT_FOLDER = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\Thermal_Clips"
+OUTPUT_FOLDER = r"E:\sorted_data\87\Thermal_Clips"
 
 FFMPEG = "ffmpeg"        # or full path to ffmpeg.exe
 

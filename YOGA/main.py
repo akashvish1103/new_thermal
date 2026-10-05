@@ -1,3 +1,4 @@
+# FOR INTEGRATION FOR LAUNCHING OF YOGA WEB APP
 # Final CODE for YOGA by Akash V.
 # This code is fially used for the Web Integration of the YOGA project.
 
@@ -75,7 +76,7 @@ SHOW_VIDEO_WINDOW = True
 LIVE_WINDOW_SEC = 15.0
 
 SMA_WINDOW = 15
-BREATHING_SMA_WINDOW = 20      # for breathing pattern
+BREATHING_SMA_WINDOW = 25      # for breathing pattern   (it was 20 previously)
 
 
 # ============================================================

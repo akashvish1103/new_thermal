@@ -20,6 +20,7 @@ where MediaPipe face detection/landmark processing is performed.
 
 # this custom module will have all the intermediate procesing  required.
 # This is Defined inside inside SCRATCH folder of root folder "scj_analysis"
+# Utility by Akash V. (i will use this in both TESTO as well as Topdon mobile thermal camera.)
 
 import cv2
 import numpy as np
@@ -219,16 +220,16 @@ def get_forehead_coordinates(frame, face_landmarks, flag):
                 # --------------------------------------------
                 # Draw landmark index
                 # --------------------------------------------
-
-                cv2.putText(
-                    frame,
-                    str(idx),
-                    (x + 5, y - 5),
-                    cv2.FONT_HERSHEY_SIMPLEX,
-                    0.5,
-                    (0, 255, 0),
-                    1
-                )
+                # Commneted this becase we dont want the Landmark index to be displayed on the frame.
+                # cv2.putText(
+                #     frame,
+                #     str(idx),
+                #     (x + 5, y - 5),
+                #     cv2.FONT_HERSHEY_SIMPLEX,
+                #     0.5,
+                #     (0, 255, 0),
+                #     1
+                # )
 
             # ------------------------------------------------
             # Safety check
@@ -383,15 +384,16 @@ def get_cheeks_coordinates(frame, face_landmarks, points_left_lst, points_right_
                 cv2.circle(frame, (x, y), 2, (0,255,0), -1)
 
                 # Draw index label
-                cv2.putText(
-                    frame,
-                    str(idx),
-                    (x, y),
-                    cv2.FONT_HERSHEY_SIMPLEX,
-                    0.3,
-                    (0,0,255),
-                    1
-                )
+                # Commented this because we dont want the Landmark index to be displayed on the frame.
+                # cv2.putText(
+                #     frame,
+                #     str(idx),
+                #     (x, y),
+                #     cv2.FONT_HERSHEY_SIMPLEX,
+                #     0.3,
+                #     (0,0,255),
+                #     1
+                
 
     polygon_left = np.array(points_left_lst, dtype=np.int32)
     polygon_right = np.array(points_right_lst, dtype=np.int32)

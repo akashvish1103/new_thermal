@@ -1,7 +1,9 @@
+# FINAL VERSION
 # This file contians all the Utilities that will be required to map pixel values to Temperature (in Celsius).
 # Using DYNAMIC MAPPING
 # contains 3 functions as of now, will more functionalities as needed....
 # This file in indside SCRATCH folder in "scj_analysis" root folder.
+# USe this CODE 
 
 
 import cv2
