@@ -1,4 +1,5 @@
 # Clipping of RGB/Thermal  Video of PASSIVE interrogation based on the  timestamps provided in the passive_MARKER CSV file.
+# Will get all 48 clips corresponding to each PASSIVE question from the original video file using the markers file.
 
 import os
 import subprocess

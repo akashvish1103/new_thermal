@@ -331,7 +331,7 @@ def get_nose_tip_coordinates(grey_frame, face_landmarks):
                 # nose_tip_crop = transforemd_frame[top_margin:bottom_margin, left_margin:right_margin]
                 
                 # CV2.RECTANGLE is modifyng the image array (Just changing, not DISPLAYING)
-                cv2.rectangle(grey_frame, (left_margin, top_margin), (right_margin, bottom_margin), (0, 255, 255), 2)
+                cv2.rectangle(grey_frame, (left_margin, top_margin), (right_margin, bottom_margin), (255, 255, 255), 2)
 
                 # Draw a red dot on the nose tip , # CV2.CIRCLE is modifyng the image array (Just changing, not DISPLAYING)
                 cv2.circle(grey_frame, (nose_x, nose_y), 3, (0, 0, 255), -1)
@@ -404,15 +404,15 @@ def get_cheeks_coordinates(frame, face_landmarks, points_left_lst, points_right_
                         frame,
                         [polygon_left],
                         isClosed=True,
-                        color=(0,255,0),
-                        thickness=1
+                        color=(255,255,255),
+                        thickness=2
                     )
     cv2.polylines(
                         frame,
                         [polygon_right],
                         isClosed=True,
-                        color=(0,255,0),
-                        thickness=1
+                        color=(255,255,255),
+                        thickness=2
                     )
             
     # mask_left = np.zeros(frame.shape, dtype=np.uint8)     # making a ndarray of zeros with the same shape as frame, this will be used as a mask to  extract the polygon region

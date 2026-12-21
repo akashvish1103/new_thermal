@@ -20,8 +20,8 @@ index_list = [33, 133, 362, 263]
 shades_index_lst = [145, 159]
 shades = []
 
-vid_path = r"D:\Lie Detection Data HTI\Yetnak\yetnak_grey_manual.mpg"
-# vid_path = r"C:\Users\Akash Vishwakarma\Downloads\krishna_grey_manual1.mp4"
+# vid_path = r"D:\Lie Detection Data HTI\Yetnak\yetnak_grey_manual.mpg"
+vid_path = r"C:\Users\Akash Vishwakarma\Downloads\krishna_grey_manual1.mp4"
 # vid_path = r"D:\Lie Detection Data HTI\Girish\girish_grey_manual.mpg"
 cap = cv2.VideoCapture(vid_path)
 

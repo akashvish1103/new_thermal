@@ -1,5 +1,5 @@
 # # Final CODE for YOGA by Akash V.
-# # This code is fially used for the Web Integration of the YOGA project.
+# # This code is fially used for the Web Integration of the YOGA project. Using mobile Thermal camera
 
 
 # # ============================================================
@@ -1018,9 +1018,9 @@
 
 #########################################################################################################################
 
-
+# This code will be used for Integration to WEB UI for TECH-VERSE launch APP
 # Final CODE for YOGA by Akash V.
-# This code is fially used for the Web Integration of the YOGA project.
+# This code is fially used for the Web Integration of the TECH-VERSE launching.
 
 
 # ============================================================
@@ -1055,11 +1055,11 @@
 # ===========================================================================================================================
 # ===========================================================================================================================
 
-
-# FInal code to integrate to Web UI (Using Mobile Themrmla Camera TOPDON TC001) it on the web UI.
-# THis code is used to get the ROI temperature and BPM from the thermal camera and display the Forehea and both cheeks 
-# mean temperature (In degree Celsius) grphs and the breathing wave and BPM. on the 
-
+# Akash V. - 05/10/2026  
+# Final code to integrate to Web UI (Using Mobile Themrmla Camera TOPDON TC001) it on the web UI.
+# THis code is used to get the ROI temperature and BPM from the thermal camera and display the Forehead and both cheeks 
+# mean temperature (In degree Celsius) grphs and the breathing wave and BPM. on the DISPLAY
+# used cld version
 
 # ============================================================
 # # TOPDON TC001 - LIVE ROI TEMPERATURE GRAPHER (RADIOMETRIC)

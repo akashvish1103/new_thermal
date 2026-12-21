@@ -17,12 +17,13 @@ import utility_linear_mapping as ulm
 
 
 # video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\71_2026-07-15\02_Psychometric_Tests\71_HDRS_Thermal.mpg"
-video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\61_passive_thermal.mpg"
-video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\71_2026-07-15\02_Psychometric_Tests\71_HDRS_Thermal_30_40.mpg"
+# video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\61_2026-07-13\01_Passive_Profiling\61_passive_thermal.mpg"
+# video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\71_2026-07-15\02_Psychometric_Tests\71_HDRS_Thermal_30_40.mpg"
 video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\71_2026-07-15\02_Psychometric_Tests\71_HDRS_Thermal_wmv_30_40.wmv"
 # video_path = r"D:\2026-08-20_Thermal_Meditation\TopInfrared\4.mp4"
-video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\44_2026-07-07\01_Passive_Profiling\44_Passive_Thermal_25_40.mpg"
-video_path = r"D:\Tihar_thermal_data_Input\Exported_Thermal_IRSoft_Sabarmati\48_Passive_Thermal_30_40.mpg"
+# video_path = r"D:\Tihar_thermal_data_Input\Sabarmati_sample_data\44_2026-07-07\01_Passive_Profiling\44_Passive_Thermal_25_40.mpg"
+# video_path = r"D:\Tihar_thermal_data_Input\Exported_Thermal_IRSoft_Sabarmati\48_Passive_Thermal_30_40.mpg"
+# video_path = r"E:\Exported_Thermal_IRSoft_Sabarmati\44_Passive_Thermal_25_40.mpg"
 
 LOG_PATH = os.path.splitext(video_path)[0] + "_roi_log.csv"
 
@@ -76,7 +77,7 @@ class LandmarkEMASmoother:
         self.prev = None
 
 
-landmark_smoother = LandmarkEMASmoother(alpha=0.4)
+landmark_smoother = LandmarkEMASmoother(alpha=0.4)                # 0.4-- Change this alpha value to adjust smoothing strength
 
 
 # ============================================================
