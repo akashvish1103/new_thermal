@@ -24,9 +24,9 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 # USER SETTINGS: edit these three folders for your machine.
 # ---------------------------------------------------------------------------
-VIDEO_DIR = Path(r"D:\Tihar_thermal_data_Input\Exported_Thermal_IRSoft_Alwar")
-MARKER_DIR = Path(r"D:\Tihar_thermal_data_Input\All_Markers_ALWAR")
-OUTPUT_DIR = Path(r"D:\Tihar_thermal_data_Input\HDRS_Module_A_Results_ALWAR")
+VIDEO_DIR = Path(r"D:\Tihar_thermal_data_Input\Exported_Thermal_IRSoft_NFSU")
+MARKER_DIR = Path(r"D:\Tihar_thermal_data_Input\ALL_Markers_NFSU")
+OUTPUT_DIR = Path(r"D:\Tihar_thermal_data_Input\HDRS_Module_A_Results_NFSU")
 
 # Keep this processor in the same folder as this runner and the utility files.
 SCRIPT_DIR = Path(__file__).resolve().parent
